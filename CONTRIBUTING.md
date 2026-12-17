@@ -1,0 +1,2 @@
+- Open all changes on a feature branch and submit a pull request using the repository PR template (direct pushes to 'main' are blocked).
+- Resolve all inline review comments before squash-merging into 'main', and report security vulnerabilities privately via the **Security** tab.
